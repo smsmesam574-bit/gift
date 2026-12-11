@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A New Chapter, My Love ♡</title>
+<style>
+:root{--pink:#d9aeb6;--deep:#9b6572;--cream:#fff8f1;--gold:#b58b65;--ink:#674b50}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+button,input{font:inherit}.screen{min-height:100svh;display:grid;place-items:center;padding:28px 18px;position:relative;overflow:hidden}
+.gate,.paper{background:#fffdf9;border:1px solid #ead9d2;border-radius:24px;box-shadow:0 18px 55px #9b65721c}
+.gate{width:min(440px,100%);padding:42px 28px;text-align:center}.eyebrow{letter-spacing:.22em;text-transform:uppercase;font:11px Arial;color:var(--gold)}
+h1,h2{font-weight:400}h1{font-size:clamp(34px,7vw,54px);margin:14px 0;color:var(--deep)}.sub{font-style:italic;color:#96777a;line-height:1.7}
+input{width:100%;padding:15px;border:1px solid #e6cfd0;border-radius:12px;background:#fffaf7;text-align:center;letter-spacing:.22em;margin:22px 0 10px;color:var(--ink)}
+.btn{border:0;border-radius:30px;padding:13px 25px;background:var(--deep);color:white;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);background:#80515e}
+.error{color:#a24d5d;min-height:20px;font:13px Arial}.hidden{display:none!important}
+main{max-width:900px;margin:auto;padding:30px 20px 80px;text-align:center}
+.hero{padding:55px 10px 30px}.hero h1{font-size:clamp(40px,8vw,68px)}.main-photo{display:block;width:min(390px,88%);aspect-ratio:3/4;object-fit:cover;margin:28px auto 22px;padding:9px;background:#fff;box-shadow:0 14px 35px #6e4d4d26;border:1px solid #ead9d2;border-radius:5px}.heart{color:#c58a96;font-size:24px}
+.paper{padding:28px;margin:20px auto;max-width:720px}.section-title{font-size:30px;color:var(--deep);margin:8px 0 22px}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:18px;align-items:center}
+.polaroid{background:#fff;padding:10px 10px 28px;box-shadow:0 8px 22px #6e4d4d20;transform:rotate(var(--tilt));max-width:220px;margin:auto;width:100%}
+.polaroid img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}.photo-placeholder{aspect-ratio:4/5;background:linear-gradient(145deg,#f3dfe0,#fff1e5);display:grid;place-items:center;color:#a77b82;font:12px Arial;padding:10px}
+.polaroid small{display:block;margin-top:12px;color:#96777a;font-style:italic}
+.envelopes{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.env{border:1px solid #e7cfd0;background:#fff7f3;border-radius:16px;padding:22px 14px;cursor:pointer;color:var(--deep);transition:.2s}
+.env:hover{transform:translateY(-4px);box-shadow:0 10px 24px #9b65721c}.env span{display:block;font-size:32px;margin-bottom:12px}
+.letter{display:none;text-align:left;white-space:pre-line;line-height:1.95;font-size:16px}.letter.open{display:block}
+.close{background:transparent;color:var(--deep);border:1px solid #d9b9bd;margin-top:20px}
+footer{padding:35px 10px;color:#9b7a7e;font-style:italic}.spark{position:absolute;color:#d7a6b0;opacity:.55;animation:float 7s ease-in-out infinite;pointer-events:none}@keyframes float{50%{transform:translateY(-18px) rotate(12deg)}}
+@media(max-width:520px){.paper{padding:22px 17px}.letter{font-size:15px}}
+</style>
+</head>
+<body>
+<div id="gate" class="screen">
+ <div class="spark" style="top:12%;left:12%">♡</div><div class="spark" style="right:12%;bottom:14%">✧</div>
+ <section class="gate">
+  <div class="eyebrow">A little secret for you</div><h1>Only for you ♡</h1>
+  <p class="sub">Only someone special knows the way in.</p>
+  <form id="passform"><input id="password" type="password" inputmode="numeric" placeholder="Enter the secret code" aria-label="Password"><button class="btn" type="submit">Open your surprise</button></form>
+  <div class="sub" style="font-size:13px;margin-top:14px">Hint: A special day for us</div><div id="error" class="error"></div>
+ </section>
+</div>
+<main id="site" class="hidden">
+ <header class="hero"><div class="eyebrow">For my favorite person</div><h1>A New Chapter,<br>My Love</h1><p class="sub">A new beginning, and all the little moments still waiting for us.</p><img class="main-photo" src="main_photo.jpeg" alt="Our favorite photo together"><div class="heart">♡ ✧ ♡</div></header>
+ <section class="paper">
+  <div class="eyebrow">Our little memories</div><h2 class="section-title">The moments I keep close</h2>
+  <div class="photos">
+   <div class="polaroid" style="--tilt:-3deg"><img src="memory_1.jpeg" alt="Our memory 1" loading="lazy"><small>My favorite memory ♡</small></div>
+   <div class="polaroid" style="--tilt:2deg"><img src="memory_2.jpeg" alt="Our memory 2" loading="lazy"><small>A little moment of us</small></div>
+   <div class="polaroid" style="--tilt:-1deg"><img src="memory_3.jpeg" alt="Our memory 3" loading="lazy"><small>Us, always</small></div>
+   <div class="polaroid" style="--tilt:3deg"><img src="memory_4.jpeg" alt="Our memory 4" loading="lazy"><small>Little things, big memories</small></div>
+   <div class="polaroid" style="--tilt:-2deg"><img src="memory_5.jpeg" alt="Our memory 5" loading="lazy"><small>My happy place</small></div>
+   <div class="polaroid" style="--tilt:2deg"><img src="memory_6.jpeg" alt="Our memory 6" loading="lazy"><small>A day to remember</small></div>
+   <div class="polaroid" style="--tilt:-3deg"><img src="memory_7.jpeg" alt="Our memory 7" loading="lazy"><small>Our story ♡</small></div>
+  </div>
+  <p class="sub" style="font-size:13px;margin-top:18px">Seven little pieces of our story, kept close. ♡</p>
+ </section>
+ <section class="paper">
+  <div class="eyebrow">Open whenever you need a reminder</div><h2 class="section-title">A few little letters</h2>
+  <div class="envelopes">
+   <button class="env" data-letter="one"><span>✉</span>A New Beginning</button>
+   <button class="env" data-letter="two"><span>✉</span>Things I don't thank you enough for...</button>
+   <button class="env" data-letter="three"><span>✉</span>One Last Little Secret</button>
+  </div>
+  <article id="one" class="letter">
+مبارك يا حبيبي على الشغل الجديد ❤️
+
+واثقة فيك، وواثقة إنك قد أي خطوة. إن شاء الله تكون بداية جديدة لحاجات كتير حلوة في حياتك، ونجاحات كتيرة. يا رب ترتاح في المكان ده، ويكون باب رزق ليك، وطريق توصل من خلاله لخطوات تانية أكبر وأهم. ♥️
+
+عارفة إني مدخلتش حياتك بدري، بس برده مدخلتش متأخر. مبسوطة إني دخلت في وقت زي ده، عشان أكون معاك وإنت بتحقق نفسك، وبتكبر، وبتجرب، وبتتعلم، لحد إن شاء الله ما توصل لمكان أكبر وتحقق نجاحات أكتر.
+
+وأنا جنبك، وفي ضهرك، وبنسند بعض، وبنشد بعض لفوق. ♥️
+
+فخورة بيك، وبكل خطوة إنت بتدخلها، وبكل حاجة إنت بتعملها.
+
+فخورة إن الراجل بتاعي شاطر وذكي ومثقف وعاقل ومجتهد ومثابر وغير متخاذل، والأهم من كل ده إنه بيحبني. 🥰
+
+بحبك، وفخورة بيك، ونفسي أفضل دايمًا أشوفك بتوصل لكل حاجة بتحلم بيها. ♥️
+ </article>
+ <article id="two" class="letter">
+شكراً على كل حاجة حلوة إنت بتعملها عشاني، وعلى كل مرة فكرت فيها فيا، وعلى كل مجهود بذلته عشان تخليني مبسوطة ومرتاحة.
+
+شكراً إنك دايماً بتحاول تفهمني، ومش بتسيب الدنيا بينا تبوظ، ودايماً بتسعى إنها تكون أحسن.
+
+شكراً إنك شخص متفهم، وإني قادرة أتكلم معاك براحتي من غير ما أقلق إنت ممكن تكون شايفني إزاي، لأني عارفة إنك شايفني من جوا، وعارف قد إيه بحبك، وقد إيه بتمنى كل حاجة بينا تفضل حلوة وتكون أحلى.
+
+شكراً على الدفا والأمان والحنية، وكل المشاعر الحلوة اللي بتوصلني منك.
+
+الحمد لله إنك موجود، ويا رب دايماً تفضل موجود، ويا رب دايماً تفضل زي ما إنت، لأني بحب كل حاجة بينا، وبحبك زي ما إنت. ♥️
+
+Thank you for being my safe place. I hope you always know how much you mean to me.
+ </article>
+ <article id="three" class="letter">
+يا رب كل حياتنا الجاية تكون حلوة، ويكون فيها حاجات أكتر تقربنا من بعض.
+
+أحلى حاجة إننا مكنّاش متوقعين كل ده من علاقتنا، بس ربنا كانت خطته أحلى بكتير مما تمنينا.
+
+ربنا يديم علينا كل حاجة حلوة بينا، ويباركلنا في بعض، ويزيدها يا رب.
+
+علاقتنا رزق لينا، وأنا بحمد ربنا إنه رزقني بيك. ♥️
+
+I can’t imagine my life without you.
+
+I wish every single day of my life to have you by my side.
+
+Here's to us, to everything we've been, and everything we're going to be.
+
+بحبك، ويا رب أفضل جنبك في كل فصول حياتنا الجاية. ❤️
+ </article>
+ <button id="closeLetter" class="btn close hidden">Back to the letters</button>
+ </section>
+ <section class="paper">
+  <div class="eyebrow">A song for us</div><h2 class="section-title">كل يوم في عمري — إليسا</h2>
+  <p class="sub">Press play and let this song be part of our little story.</p>
+  <iframe style="border-radius:14px;max-width:100%" src="https://open.spotify.com/embed/track/5SnZwtWr4RcHClLaQxO5q8?utm_source=generator" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+ </section>
+ <footer><div class="heart">♡</div><h2 class="section-title">My favorite person.<br>My favorite blessing.<br>My forever.</h2>Here's to us, and every chapter still to come. ♡</footer>
+</main>
+<script>
+const form=document.getElementById('passform'), gate=document.getElementById('gate'), site=document.getElementById('site');
+form.addEventListener('submit',e=>{e.preventDefault();if(document.getElementById('password').value==='25112026'){gate.classList.add('hidden');site.classList.remove('hidden');window.scrollTo(0,0)}else{document.getElementById('error').textContent='Not quite… try again, my love ♡'}});
+document.querySelectorAll('.env').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.envelopes').forEach(x=>x.classList.add('hidden'));document.querySelectorAll('.letter').forEach(x=>x.classList.remove('open'));document.getElementById(b.dataset.letter).classList.add('open');document.getElementById('closeLetter').classList.remove('hidden')}));
+document.getElementById('closeLetter').addEventListener('click',()=>{document.querySelectorAll('.letter').forEach(x=>x.classList.remove('open'));document.querySelector('.envelopes').classList.remove('hidden');document.getElementById('closeLetter').classList.add('hidden')});
+</script>
+</body></html>
